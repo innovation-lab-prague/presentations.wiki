@@ -1,4 +1,6 @@
 # Preparation
+<details>
+
 - [ ] have presentation in advance to ensure quality
 - [ ] offer presentation training to the speaker
 - [ ] create visuals
@@ -20,8 +22,11 @@
 - [ ] install screen recorder
 - [ ] test screen recorder
 
+</details>
+
 # Presentation
 
+<details>
 ## Notebook
 - [ ] save presentation
 - [ ] open presentation on extended display
@@ -39,6 +44,8 @@
 
 ## Final
 - [ ] start recording on all devices few minutes before the presentation starts
+
+</details>
 
 # Post-processing
 - [ ] Collect all video/audio/photo/presentation sources on SSD disk
