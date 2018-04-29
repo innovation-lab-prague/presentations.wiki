@@ -1,5 +1,6 @@
 # Preparation
 <details>
+
 - [ ] have presentation in advance to ensure quality
 - [ ] offer presentation training to the speaker
 - [ ] create visuals
@@ -24,6 +25,7 @@
 
 # Presentation
 <details>
+
 ## Notebook
 - [ ] save presentation
 - [ ] open presentation on extended display
