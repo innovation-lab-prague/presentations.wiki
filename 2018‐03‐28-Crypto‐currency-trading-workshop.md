@@ -27,6 +27,7 @@
 # Presentation
 
 <details>
+
 ## Notebook
 - [x] save presentation
 - [x] open presentation on extended display
