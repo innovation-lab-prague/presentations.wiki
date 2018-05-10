@@ -71,8 +71,8 @@
 - [x] use youtube description
 
 ## Review 
-- [ ] video
-- [ ] blog post
+- [x] video
+- [x] blog post
 
 ## Final
 - [x] link youtube and video together
