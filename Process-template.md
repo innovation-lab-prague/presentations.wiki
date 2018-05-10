@@ -49,7 +49,8 @@
 - [ ] Prepare create youtube description
 
 ## Graphic
-- [ ] Create an intro and an outro image
+- [ ] Create an intro image
+- [ ] Create an outro image
 - [ ] Create a thumbnail for the video on youtube
 
 ## Video
