@@ -53,7 +53,7 @@
 
 ## Text
 - [x] Create post on the innovation-lab blog
-- [ ] Prepare create youtube description
+- [x] Prepare create youtube description
 
 ## Graphic
 - [ ] Create an intro and an outro image
@@ -63,18 +63,18 @@
 - [x] initial assembly
 - [x] rough cut
 - [x] insert the intro and outro image
-- [ ] final cut
-- [ ] export video for youtube: h264 (mp4), high quality
+- [x] final cut
+- [x] export video for youtube: h264 (mp4), high quality
 - [ ] export video disclaimer
-- [ ] upload video to youtube as not listed video
-- [ ] use the thumbnail for the youtube video
-- [ ] use youtube description
+- [x] upload video to youtube as not listed video
+- [x] use the thumbnail for the youtube video
+- [x] use youtube description
 
 ## Review 
 - [ ] video
 - [ ] blog post
 
 ## Final
-- [ ] link youtube and video together
-- [ ] publish the video
-- [ ] publish the blog post
+- [x] link youtube and video together
+- [x] publish the video
+- [x] publish the blog post
