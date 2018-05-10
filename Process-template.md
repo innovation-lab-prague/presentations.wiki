@@ -1,4 +1,5 @@
 # Preparation
+- [ ] send email and calendar notice to presenter that contains exact date, time and place
 - [ ] have presentation in advance to ensure quality
 - [ ] offer presentation training to the speaker
 - [ ] create visuals
