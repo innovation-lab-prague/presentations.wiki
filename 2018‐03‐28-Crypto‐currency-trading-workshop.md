@@ -76,6 +76,6 @@
 
 ## Final
 - [x] link youtube and video together
-- [x] publish the video
-- [x] publish the blog post
+- [x] publish the video: https://www.youtube.com/watch?v=i-6NYGwFOVo
+- [x] publish the blog post: https://innovation-lab.cz/blog/Introduction-to-cryptocurrency.html
 - [ ] publish the video disclaimer as not listed
