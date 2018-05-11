@@ -72,3 +72,4 @@
 - [ ] link youtube and video together
 - [ ] publish the video
 - [ ] publish the blog post
+- [ ] publish the video disclaimer as a not listed video
