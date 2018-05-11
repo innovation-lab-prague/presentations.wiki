@@ -65,7 +65,7 @@
 - [x] insert the intro and outro image
 - [x] final cut
 - [x] export video for youtube: h264 (mp4), high quality
-- [ ] export video disclaimer
+- [x] export video disclaimer
 - [x] upload video to youtube as not listed video
 - [x] use the thumbnail for the youtube video
 - [x] use youtube description
@@ -78,4 +78,5 @@
 - [x] link youtube and video together
 - [x] publish the video: https://www.youtube.com/watch?v=i-6NYGwFOVo
 - [x] publish the blog post: https://innovation-lab.cz/blog/Introduction-to-cryptocurrency.html
-- [ ] publish the video disclaimer as not listed
+- [x] publish the video disclaimer as not listed youtube video: https://youtu.be/i-6NYGwFOVo?t=25
+  - disclaimer is part of the main video
