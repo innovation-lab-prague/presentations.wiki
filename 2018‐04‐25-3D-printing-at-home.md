@@ -57,8 +57,8 @@
 - [ ] Create a thumbnail for the video on youtube
 
 ## Video
-- [ ] initial assembly
-- [ ] rough cut
+- [x] initial assembly
+- [x] rough cut
 - [ ] insert the intro and outro image
 - [ ] final cut
 - [ ] export video for youtube: h264 (mp4), high quality
