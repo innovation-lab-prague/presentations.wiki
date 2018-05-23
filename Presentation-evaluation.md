@@ -1,0 +1,3 @@
+- presentation slides delivery 1 week in advance
+- feedback on slides
+- presentation format is markdown, fallback pdf
