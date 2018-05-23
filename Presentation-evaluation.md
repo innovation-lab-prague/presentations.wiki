@@ -1,6 +1,8 @@
 - presentation slides delivery 1 week in advance
-- feedback on slides
 - presentation format is html/javascript, fallback pdf
   - [reveal-md](https://github.com/webpro/reveal-md)
   - [revealjs](https://revealjs.com/)
   - [other](https://github.com/astefanutti/decktape)
+- feedback on slides
+- incorporation of the feedback into presentation
+  - go/no-go decision is based on that
